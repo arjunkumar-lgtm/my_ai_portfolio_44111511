@@ -1,0 +1,902 @@
+[
+  {
+    "book_id": "BK001",
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "subject": "Computer Science",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "A-01"
+  },
+  {
+    "book_id": "BK002",
+    "title": "Automate the Boring Stuff with Python",
+    "author": "Al Sweigart",
+    "subject": "Computer Science",
+    "level": "Beginner",
+    "copies_available": 3,
+    "shelf": "A-02"
+  },
+  {
+    "book_id": "BK003",
+    "title": "Think Python",
+    "author": "Allen B. Downey",
+    "subject": "Computer Science",
+    "level": "Advanced",
+    "copies_available": 4,
+    "shelf": "A-03"
+  },
+  {
+    "book_id": "BK004",
+    "title": "Fluent Python",
+    "author": "Luciano Ramalho",
+    "subject": "Computer Science",
+    "level": "Intermediate",
+    "copies_available": 5,
+    "shelf": "A-04"
+  },
+  {
+    "book_id": "BK005",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "subject": "Computer Science",
+    "level": "Beginner",
+    "copies_available": 1,
+    "shelf": "A-05"
+  },
+  {
+    "book_id": "BK006",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt and David Thomas",
+    "subject": "Computer Science",
+    "level": "Advanced",
+    "copies_available": 2,
+    "shelf": "A-06"
+  },
+  {
+    "book_id": "BK007",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein",
+    "subject": "Computer Science",
+    "level": "Intermediate",
+    "copies_available": 3,
+    "shelf": "A-07"
+  },
+  {
+    "book_id": "BK008",
+    "title": "Design Patterns",
+    "author": "Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides",
+    "subject": "Computer Science",
+    "level": "Beginner",
+    "copies_available": 4,
+    "shelf": "A-08"
+  },
+  {
+    "book_id": "BK009",
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James F. Kurose and Keith W. Ross",
+    "subject": "Computer Science",
+    "level": "Advanced",
+    "copies_available": 5,
+    "shelf": "A-09"
+  },
+  {
+    "book_id": "BK010",
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz, Peter B. Galvin, and Greg Gagne",
+    "subject": "Computer Science",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "A-10"
+  },
+  {
+    "book_id": "BK011",
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz, Henry F. Korth, and S. Sudarshan",
+    "subject": "Computer Science",
+    "level": "Beginner",
+    "copies_available": 0,
+    "shelf": "A-11"
+  },
+  {
+    "book_id": "BK012",
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell and Peter Norvig",
+    "subject": "Computer Science",
+    "level": "Advanced",
+    "copies_available": 3,
+    "shelf": "A-12"
+  },
+  {
+    "book_id": "BK013",
+    "title": "The C Programming Language",
+    "author": "Brian W. Kernighan and Dennis M. Ritchie",
+    "subject": "Computer Science",
+    "level": "Intermediate",
+    "copies_available": 4,
+    "shelf": "A-13"
+  },
+  {
+    "book_id": "BK014",
+    "title": "The Art of Computer Programming, Volume 1",
+    "author": "Donald E. Knuth",
+    "subject": "Computer Science",
+    "level": "Beginner",
+    "copies_available": 5,
+    "shelf": "A-14"
+  },
+  {
+    "book_id": "BK015",
+    "title": "Computer Organization and Design",
+    "author": "David A. Patterson and John L. Hennessy",
+    "subject": "Computer Science",
+    "level": "Advanced",
+    "copies_available": 1,
+    "shelf": "A-15"
+  },
+  {
+    "book_id": "BK016",
+    "title": "How to Solve It",
+    "author": "George Pólya",
+    "subject": "Mathematics",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "B-01"
+  },
+  {
+    "book_id": "BK017",
+    "title": "The Joy of x",
+    "author": "Steven H. Strogatz",
+    "subject": "Mathematics",
+    "level": "Beginner",
+    "copies_available": 0,
+    "shelf": "B-02"
+  },
+  {
+    "book_id": "BK018",
+    "title": "Calculus",
+    "author": "James Stewart",
+    "subject": "Mathematics",
+    "level": "Advanced",
+    "copies_available": 4,
+    "shelf": "B-03"
+  },
+  {
+    "book_id": "BK019",
+    "title": "Thomas' Calculus",
+    "author": "George B. Thomas, Maurice D. Weir, and Joel Hass",
+    "subject": "Mathematics",
+    "level": "Intermediate",
+    "copies_available": 5,
+    "shelf": "B-04"
+  },
+  {
+    "book_id": "BK020",
+    "title": "Linear Algebra and Its Applications",
+    "author": "David C. Lay",
+    "subject": "Mathematics",
+    "level": "Beginner",
+    "copies_available": 1,
+    "shelf": "B-05"
+  },
+  {
+    "book_id": "BK021",
+    "title": "Introduction to Linear Algebra",
+    "author": "Gilbert Strang",
+    "subject": "Mathematics",
+    "level": "Advanced",
+    "copies_available": 2,
+    "shelf": "B-06"
+  },
+  {
+    "book_id": "BK022",
+    "title": "Discrete Mathematics and Its Applications",
+    "author": "Kenneth H. Rosen",
+    "subject": "Mathematics",
+    "level": "Intermediate",
+    "copies_available": 0,
+    "shelf": "B-07"
+  },
+  {
+    "book_id": "BK023",
+    "title": "A Book of Abstract Algebra",
+    "author": "Charles C. Pinter",
+    "subject": "Mathematics",
+    "level": "Beginner",
+    "copies_available": 4,
+    "shelf": "B-08"
+  },
+  {
+    "book_id": "BK024",
+    "title": "Principles of Mathematical Analysis",
+    "author": "Walter Rudin",
+    "subject": "Mathematics",
+    "level": "Advanced",
+    "copies_available": 5,
+    "shelf": "B-09"
+  },
+  {
+    "book_id": "BK025",
+    "title": "Introduction to Probability",
+    "author": "Dimitri P. Bertsekas and John N. Tsitsiklis",
+    "subject": "Mathematics",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "B-10"
+  },
+  {
+    "book_id": "BK026",
+    "title": "A First Course in Probability",
+    "author": "Sheldon Ross",
+    "subject": "Mathematics",
+    "level": "Beginner",
+    "copies_available": 2,
+    "shelf": "B-11"
+  },
+  {
+    "book_id": "BK027",
+    "title": "Concrete Mathematics",
+    "author": "Ronald L. Graham, Donald E. Knuth, and Oren Patashnik",
+    "subject": "Mathematics",
+    "level": "Advanced",
+    "copies_available": 3,
+    "shelf": "B-12"
+  },
+  {
+    "book_id": "BK028",
+    "title": "The Princeton Companion to Mathematics",
+    "author": "Timothy Gowers",
+    "subject": "Mathematics",
+    "level": "Intermediate",
+    "copies_available": 4,
+    "shelf": "B-13"
+  },
+  {
+    "book_id": "BK029",
+    "title": "Number Theory",
+    "author": "George E. Andrews",
+    "subject": "Mathematics",
+    "level": "Beginner",
+    "copies_available": 5,
+    "shelf": "B-14"
+  },
+  {
+    "book_id": "BK030",
+    "title": "Geometry and the Imagination",
+    "author": "David Hilbert and S. Cohn-Vossen",
+    "subject": "Mathematics",
+    "level": "Advanced",
+    "copies_available": 1,
+    "shelf": "B-15"
+  },
+  {
+    "book_id": "BK031",
+    "title": "Six Easy Pieces",
+    "author": "Richard P. Feynman",
+    "subject": "Physics",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "C-01"
+  },
+  {
+    "book_id": "BK032",
+    "title": "The Feynman Lectures on Physics, Volume I",
+    "author": "Richard P. Feynman, Robert B. Leighton, and Matthew Sands",
+    "subject": "Physics",
+    "level": "Beginner",
+    "copies_available": 3,
+    "shelf": "C-02"
+  },
+  {
+    "book_id": "BK033",
+    "title": "University Physics",
+    "author": "Hugh D. Young and Roger A. Freedman",
+    "subject": "Physics",
+    "level": "Advanced",
+    "copies_available": 0,
+    "shelf": "C-03"
+  },
+  {
+    "book_id": "BK034",
+    "title": "Fundamentals of Physics",
+    "author": "David Halliday, Robert Resnick, and Jearl Walker",
+    "subject": "Physics",
+    "level": "Intermediate",
+    "copies_available": 0,
+    "shelf": "C-04"
+  },
+  {
+    "book_id": "BK035",
+    "title": "Introduction to Electrodynamics",
+    "author": "David J. Griffiths",
+    "subject": "Physics",
+    "level": "Beginner",
+    "copies_available": 1,
+    "shelf": "C-05"
+  },
+  {
+    "book_id": "BK036",
+    "title": "Classical Mechanics",
+    "author": "Herbert Goldstein, Charles P. Poole, and John L. Safko",
+    "subject": "Physics",
+    "level": "Advanced",
+    "copies_available": 2,
+    "shelf": "C-06"
+  },
+  {
+    "book_id": "BK037",
+    "title": "Introduction to Quantum Mechanics",
+    "author": "David J. Griffiths and Darrell F. Schroeter",
+    "subject": "Physics",
+    "level": "Intermediate",
+    "copies_available": 3,
+    "shelf": "C-07"
+  },
+  {
+    "book_id": "BK038",
+    "title": "Concepts of Modern Physics",
+    "author": "Arthur Beiser",
+    "subject": "Physics",
+    "level": "Beginner",
+    "copies_available": 4,
+    "shelf": "C-08"
+  },
+  {
+    "book_id": "BK039",
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "subject": "Physics",
+    "level": "Advanced",
+    "copies_available": 5,
+    "shelf": "C-09"
+  },
+  {
+    "book_id": "BK040",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "subject": "Physics",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "C-10"
+  },
+  {
+    "book_id": "BK041",
+    "title": "Campbell Biology",
+    "author": "Lisa A. Urry, Michael L. Cain, Steven A. Wasserman, Peter V. Minorsky, and Rebecca B. Orr",
+    "subject": "Biology",
+    "level": "Advanced",
+    "copies_available": 2,
+    "shelf": "D-01"
+  },
+  {
+    "book_id": "BK042",
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "subject": "Biology",
+    "level": "Intermediate",
+    "copies_available": 3,
+    "shelf": "D-02"
+  },
+  {
+    "book_id": "BK043",
+    "title": "The Gene: An Intimate History",
+    "author": "Siddhartha Mukherjee",
+    "subject": "Biology",
+    "level": "Beginner",
+    "copies_available": 4,
+    "shelf": "D-03"
+  },
+  {
+    "book_id": "BK044",
+    "title": "Molecular Biology of the Cell",
+    "author": "Bruce Alberts, Alexander Johnson, Julian Lewis, David Morgan, Martin Raff, Keith Roberts, and Peter Walter",
+    "subject": "Biology",
+    "level": "Advanced",
+    "copies_available": 0,
+    "shelf": "D-04"
+  },
+  {
+    "book_id": "BK045",
+    "title": "Biology",
+    "author": "Neil A. Campbell and Jane B. Reece",
+    "subject": "Biology",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "D-05"
+  },
+  {
+    "book_id": "BK046",
+    "title": "The Origin of Species",
+    "author": "Charles Darwin",
+    "subject": "Biology",
+    "level": "Beginner",
+    "copies_available": 2,
+    "shelf": "D-06"
+  },
+  {
+    "book_id": "BK047",
+    "title": "Silent Spring",
+    "author": "Rachel Carson",
+    "subject": "Biology",
+    "level": "Advanced",
+    "copies_available": 3,
+    "shelf": "D-07"
+  },
+  {
+    "book_id": "BK048",
+    "title": "I Contain Multitudes",
+    "author": "Ed Yong",
+    "subject": "Biology",
+    "level": "Intermediate",
+    "copies_available": 4,
+    "shelf": "D-08"
+  },
+  {
+    "book_id": "BK049",
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "subject": "Biology",
+    "level": "Beginner",
+    "copies_available": 5,
+    "shelf": "D-09"
+  },
+  {
+    "book_id": "BK050",
+    "title": "The Double Helix",
+    "author": "James D. Watson",
+    "subject": "Biology",
+    "level": "Advanced",
+    "copies_available": 1,
+    "shelf": "D-10"
+  },
+  {
+    "book_id": "BK051",
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "subject": "Business",
+    "level": "Beginner",
+    "copies_available": 0,
+    "shelf": "E-01"
+  },
+  {
+    "book_id": "BK052",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "subject": "Business",
+    "level": "Advanced",
+    "copies_available": 3,
+    "shelf": "E-02"
+  },
+  {
+    "book_id": "BK053",
+    "title": "The Personal MBA",
+    "author": "Josh Kaufman",
+    "subject": "Business",
+    "level": "Intermediate",
+    "copies_available": 4,
+    "shelf": "E-03"
+  },
+  {
+    "book_id": "BK054",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "subject": "Business",
+    "level": "Beginner",
+    "copies_available": 5,
+    "shelf": "E-04"
+  },
+  {
+    "book_id": "BK055",
+    "title": "Principles",
+    "author": "Ray Dalio",
+    "subject": "Business",
+    "level": "Advanced",
+    "copies_available": 0,
+    "shelf": "E-05"
+  },
+  {
+    "book_id": "BK056",
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton M. Christensen",
+    "subject": "Business",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "E-06"
+  },
+  {
+    "book_id": "BK057",
+    "title": "Blue Ocean Strategy",
+    "author": "W. Chan Kim and Renée Mauborgne",
+    "subject": "Business",
+    "level": "Beginner",
+    "copies_available": 3,
+    "shelf": "E-07"
+  },
+  {
+    "book_id": "BK058",
+    "title": "The E-Myth Revisited",
+    "author": "Michael E. Gerber",
+    "subject": "Business",
+    "level": "Advanced",
+    "copies_available": 4,
+    "shelf": "E-08"
+  },
+  {
+    "book_id": "BK059",
+    "title": "Measure What Matters",
+    "author": "John Doerr",
+    "subject": "Business",
+    "level": "Intermediate",
+    "copies_available": 5,
+    "shelf": "E-09"
+  },
+  {
+    "book_id": "BK060",
+    "title": "The Goal",
+    "author": "Eliyahu M. Goldratt",
+    "subject": "Business",
+    "level": "Beginner",
+    "copies_available": 1,
+    "shelf": "E-10"
+  },
+  {
+    "book_id": "BK061",
+    "title": "Psychology",
+    "author": "David G. Myers and C. Nathan DeWall",
+    "subject": "Psychology",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "F-01"
+  },
+  {
+    "book_id": "BK062",
+    "title": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "subject": "Psychology",
+    "level": "Beginner",
+    "copies_available": 3,
+    "shelf": "F-02"
+  },
+  {
+    "book_id": "BK063",
+    "title": "Influence: The Psychology of Persuasion",
+    "author": "Robert B. Cialdini",
+    "subject": "Psychology",
+    "level": "Advanced",
+    "copies_available": 4,
+    "shelf": "F-03"
+  },
+  {
+    "book_id": "BK064",
+    "title": "The Man Who Mistook His Wife for a Hat",
+    "author": "Oliver Sacks",
+    "subject": "Psychology",
+    "level": "Intermediate",
+    "copies_available": 5,
+    "shelf": "F-04"
+  },
+  {
+    "book_id": "BK065",
+    "title": "Emotional Intelligence",
+    "author": "Daniel Goleman",
+    "subject": "Psychology",
+    "level": "Beginner",
+    "copies_available": 1,
+    "shelf": "F-05"
+  },
+  {
+    "book_id": "BK066",
+    "title": "The Body Keeps the Score",
+    "author": "Bessel van der Kolk",
+    "subject": "Psychology",
+    "level": "Advanced",
+    "copies_available": 0,
+    "shelf": "F-06"
+  },
+  {
+    "book_id": "BK067",
+    "title": "The Happiness Hypothesis",
+    "author": "Jonathan Haidt",
+    "subject": "Psychology",
+    "level": "Intermediate",
+    "copies_available": 3,
+    "shelf": "F-07"
+  },
+  {
+    "book_id": "BK068",
+    "title": "Flow",
+    "author": "Mihaly Csikszentmihalyi",
+    "subject": "Psychology",
+    "level": "Beginner",
+    "copies_available": 0,
+    "shelf": "F-08"
+  },
+  {
+    "book_id": "BK069",
+    "title": "The Interpretation of Dreams",
+    "author": "Sigmund Freud",
+    "subject": "Psychology",
+    "level": "Advanced",
+    "copies_available": 5,
+    "shelf": "F-09"
+  },
+  {
+    "book_id": "BK070",
+    "title": "The Righteous Mind",
+    "author": "Jonathan Haidt",
+    "subject": "Psychology",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "F-10"
+  },
+  {
+    "book_id": "BK071",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "subject": "Literature",
+    "level": "Advanced",
+    "copies_available": 2,
+    "shelf": "G-01"
+  },
+  {
+    "book_id": "BK072",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "subject": "Literature",
+    "level": "Intermediate",
+    "copies_available": 3,
+    "shelf": "G-02"
+  },
+  {
+    "book_id": "BK073",
+    "title": "1984",
+    "author": "George Orwell",
+    "subject": "Literature",
+    "level": "Beginner",
+    "copies_available": 4,
+    "shelf": "G-03"
+  },
+  {
+    "book_id": "BK074",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "subject": "Literature",
+    "level": "Advanced",
+    "copies_available": 5,
+    "shelf": "G-04"
+  },
+  {
+    "book_id": "BK075",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "subject": "Literature",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "G-05"
+  },
+  {
+    "book_id": "BK076",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "subject": "Literature",
+    "level": "Beginner",
+    "copies_available": 2,
+    "shelf": "G-06"
+  },
+  {
+    "book_id": "BK077",
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel García Márquez",
+    "subject": "Literature",
+    "level": "Advanced",
+    "copies_available": 0,
+    "shelf": "G-07"
+  },
+  {
+    "book_id": "BK078",
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "subject": "Literature",
+    "level": "Intermediate",
+    "copies_available": 4,
+    "shelf": "G-08"
+  },
+  {
+    "book_id": "BK079",
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "subject": "Literature",
+    "level": "Beginner",
+    "copies_available": 5,
+    "shelf": "G-09"
+  },
+  {
+    "book_id": "BK080",
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "subject": "Literature",
+    "level": "Advanced",
+    "copies_available": 1,
+    "shelf": "G-10"
+  },
+  {
+    "book_id": "BK081",
+    "title": "The Handmaid's Tale",
+    "author": "Margaret Atwood",
+    "subject": "Literature",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "G-11"
+  },
+  {
+    "book_id": "BK082",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "subject": "Literature",
+    "level": "Beginner",
+    "copies_available": 3,
+    "shelf": "G-12"
+  },
+  {
+    "book_id": "BK083",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "subject": "Literature",
+    "level": "Advanced",
+    "copies_available": 4,
+    "shelf": "G-13"
+  },
+  {
+    "book_id": "BK084",
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "subject": "Literature",
+    "level": "Intermediate",
+    "copies_available": 5,
+    "shelf": "G-14"
+  },
+  {
+    "book_id": "BK085",
+    "title": "The God of Small Things",
+    "author": "Arundhati Roy",
+    "subject": "Literature",
+    "level": "Beginner",
+    "copies_available": 0,
+    "shelf": "G-15"
+  },
+  {
+    "book_id": "BK086",
+    "title": "The Silk Roads",
+    "author": "Peter Frankopan",
+    "subject": "History",
+    "level": "Advanced",
+    "copies_available": 2,
+    "shelf": "H-01"
+  },
+  {
+    "book_id": "BK087",
+    "title": "A People's History of the United States",
+    "author": "Howard Zinn",
+    "subject": "History",
+    "level": "Intermediate",
+    "copies_available": 3,
+    "shelf": "H-02"
+  },
+  {
+    "book_id": "BK088",
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "subject": "History",
+    "level": "Beginner",
+    "copies_available": 0,
+    "shelf": "H-03"
+  },
+  {
+    "book_id": "BK089",
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "subject": "History",
+    "level": "Advanced",
+    "copies_available": 5,
+    "shelf": "H-04"
+  },
+  {
+    "book_id": "BK090",
+    "title": "The Histories",
+    "author": "Herodotus",
+    "subject": "History",
+    "level": "Intermediate",
+    "copies_available": 1,
+    "shelf": "H-05"
+  },
+  {
+    "book_id": "BK091",
+    "title": "The Discovery of India",
+    "author": "Jawaharlal Nehru",
+    "subject": "History",
+    "level": "Beginner",
+    "copies_available": 2,
+    "shelf": "H-06"
+  },
+  {
+    "book_id": "BK092",
+    "title": "India After Gandhi",
+    "author": "Ramachandra Guha",
+    "subject": "History",
+    "level": "Advanced",
+    "copies_available": 3,
+    "shelf": "H-07"
+  },
+  {
+    "book_id": "BK093",
+    "title": "The Wright Brothers",
+    "author": "David McCullough",
+    "subject": "History",
+    "level": "Intermediate",
+    "copies_available": 4,
+    "shelf": "H-08"
+  },
+  {
+    "book_id": "BK094",
+    "title": "SPQR: A History of Ancient Rome",
+    "author": "Mary Beard",
+    "subject": "History",
+    "level": "Beginner",
+    "copies_available": 5,
+    "shelf": "H-09"
+  },
+  {
+    "book_id": "BK095",
+    "title": "The Making of the Atomic Bomb",
+    "author": "Richard Rhodes",
+    "subject": "History",
+    "level": "Advanced",
+    "copies_available": 1,
+    "shelf": "H-10"
+  },
+  {
+    "book_id": "BK096",
+    "title": "The Rise and Fall of the Third Reich",
+    "author": "William L. Shirer",
+    "subject": "History",
+    "level": "Intermediate",
+    "copies_available": 2,
+    "shelf": "H-11"
+  },
+  {
+    "book_id": "BK097",
+    "title": "The Warmth of Other Suns",
+    "author": "Isabel Wilkerson",
+    "subject": "History",
+    "level": "Beginner",
+    "copies_available": 3,
+    "shelf": "H-12"
+  },
+  {
+    "book_id": "BK098",
+    "title": "The Crusades",
+    "author": "Thomas Asbridge",
+    "subject": "History",
+    "level": "Advanced",
+    "copies_available": 4,
+    "shelf": "H-13"
+  },
+  {
+    "book_id": "BK099",
+    "title": "The Reformation",
+    "author": "Diarmaid MacCulloch",
+    "subject": "History",
+    "level": "Intermediate",
+    "copies_available": 0,
+    "shelf": "H-14"
+  },
+  {
+    "book_id": "BK100",
+    "title": "The First World War",
+    "author": "John Keegan",
+    "subject": "History",
+    "level": "Beginner",
+    "copies_available": 1,
+    "shelf": "H-15"
+  }
+]
